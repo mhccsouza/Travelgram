@@ -30,5 +30,13 @@
   --fs-lg: 2rem;
 
   --fw-base: 400;
-  --fw-bold: 700; 
+  --fw-bold: 700;
+
+  --px-lg: 1rem;
+}
+
+@media (width >= 80em){
+  :root {
+    --px-lg: 2rem;
+  }
 }

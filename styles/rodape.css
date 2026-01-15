@@ -1,0 +1,32 @@
+#footer{
+  & .container {
+    --padding-block: 1rem;
+    padding-block: var(--padding-block);
+    & p, 
+    & ul li {
+      font: 400 0.875rem/1.5 var(--ff-sans);
+    }
+    & p {
+      text-align: center;
+    }
+  }
+}
+  
+@media (width >= 80em) {
+  #footer {
+    & .container.grid {
+      grid-auto-flow: column;
+    }
+    & .container {
+      --padding-block: 1.5rem;
+      
+      & p {
+        margin-right: auto;
+      }
+
+      & > ul {
+        margin-left: auto;
+      }
+    }
+  }
+}

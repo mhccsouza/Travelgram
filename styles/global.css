@@ -27,7 +27,7 @@
   --fs-base: 1rem;
   --fs-sm: .75rem;
   --fs-md: .875rem;
-  --fs-lg: 2rem;
+  --fs-lg: 1.5rem;
 
   --fw-base: 400;
   --fw-bold: 700;
@@ -54,13 +54,23 @@ a {
   }
 }
 
+h1 {
+  font: var(--fw-bold) var(--fs-lg)/1.25 var(--ff-sans);
+  color: var(--text-color-primary);
+}
+
 img {
   max-width: 100%;
   display: inline-block;
 }
 
+ul[role="list"] {
+  list-style: none;
+}
+
 @media (width >= 80em){
   :root {
     --px-lg: 2rem;
+    --fs-lg: 2rem;
   }
 }

@@ -1,0 +1,51 @@
+#about {
+  & .container {
+    padding-inline: 2rem;
+    padding-block: 2rem;
+    gap: 2rem;
+
+    & .profile {
+      & > img {
+        width: 7.5rem;
+        border-radius: 50%;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+      }
+      & .profile-dados {
+        & p {
+          margin-top: .5rem;
+        }
+      }
+
+      &.flex {
+        flex-direction: column;
+      }
+    }
+  }
+}
+
+@media (width >= 80em) {
+  #about {
+    & .container {
+      gap: 0;
+      &.grid {
+        grid-auto-flow: column;
+      }
+      & .profile {
+        & > img {
+          width: 11rem;
+        }
+        & .profile-dados {
+          max-width: 37rem;
+        }
+        &.flex {
+          flex-direction: initial;
+          gap: 2rem;
+        }
+      }
+      & ul[role="list"] {
+        margin-left: auto;
+      }
+    }
+  }
+}

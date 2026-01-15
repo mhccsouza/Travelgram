@@ -14,11 +14,6 @@
   align-items: center;
 }
 
-.even-columns {
-  display: grid;
-  gap: 1rem;
-}
-
 .desktop-only {
   display: none;
 }
@@ -34,11 +29,6 @@
 }
 
 @media (width >= 80em) {
-  .even-columns {
-    grid-auto-flow: column;
-    grid-auto-columns: 1fr;
-  }
-
   .desktop-only {
     display: initial;
   }

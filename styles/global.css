@@ -35,6 +35,30 @@
   --px-lg: 1rem;
 }
 
+html {
+  font: var(--fw-base) var(--fs-base)/1.5 var(--ff-sans);
+  color: var(--text-color-secondary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover {
+    color: var(--brand-color);
+    text-decoration: underline;
+
+    & svg path {
+      fill: var(--brand-color);
+    }
+  }
+}
+
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
 @media (width >= 80em){
   :root {
     --px-lg: 2rem;

@@ -10,6 +10,10 @@
   gap: 1rem;
 }
 
+.items-center {
+  align-items: center;
+}
+
 .even-columns {
   display: grid;
   gap: 1rem;

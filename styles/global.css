@@ -12,3 +12,23 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+:root {
+  --brand-color: #ef5f4c;
+  --bg-color: #ffff;
+  --surface-color: #d9d9d9;
+  --shape-transparency: rgba(255, 255, 255, .56);
+
+  --text-color-primary: #313131;
+  --text-color-secondary: #6c6c6c;
+
+  --ff-sans: "Poppins", sans-serif;
+  
+  --fs-base: 1rem;
+  --fs-sm: .75rem;
+  --fs-md: .875rem;
+  --fs-lg: 2rem;
+
+  --fw-base: 400;
+  --fw-bold: 700; 
+}
